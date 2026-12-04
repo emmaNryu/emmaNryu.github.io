@@ -2,178 +2,63 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Emma Jiseong Ryu – Large-Scale Travel Project Management</title>
-<meta name="description" content="45+ school group travel projects, solo-led from public bidding to final settlement (2023–2026).">
-<meta property="og:title" content="Emma Jiseong Ryu – Large-Scale Travel Project Management">
-<meta property="og:description" content="45+ school group travel projects, solo-led from public bidding to final settlement (2023–2026).">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emma Ryu — I Make Things Happen.</title>
+<meta name="description" content="Emma Ryu is a travel project lead and creative marketer who turns ideas into thoughtful experiences.">
+<meta name="theme-color" content="#fff6e9">
+<meta property="og:title" content="Emma Ryu — I Make Things Happen.">
+<meta property="og:description" content="Travel, people, projects and creative ideas. Meet Emma.">
 <meta property="og:image" content="assets/img/buses-dusk.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#F5F7F8; --surface:#FFFFFF; --ink:#16212B; --muted:#5B6773; --line:#D5DBE0; --accent:#0E5A6B; --bar:#16212B; --bar-hi:#0E5A6B;
-  color-scheme:light; box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#0F161C; --surface:#17212A; --ink:#EAF0F4; --muted:#9AA8B4; --line:#2B3946; --accent:#59B5C6; --bar:#3A4C5B; --bar-hi:#59B5C6; color-scheme:dark;}
-}
-:root[data-theme="dark"]{--bg:#0F161C; --surface:#17212A; --ink:#EAF0F4; --muted:#9AA8B4; --line:#2B3946; --accent:#59B5C6; --bar:#3A4C5B; --bar-hi:#59B5C6; color-scheme:dark;}
-*{box-sizing:border-box}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Schibsted Grotesk","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
-main{max-width:1000px;margin:0 auto;padding:56px 24px 80px}
-h1{font-size:clamp(2.2rem,5.5vw,3.6rem);line-height:1.04;letter-spacing:-.025em;font-weight:800;margin:0 0 16px}
-h2{font-size:1.5rem;letter-spacing:-.015em;margin:0 0 6px;font-weight:700}
-p{margin:0}
-.name{color:var(--accent);font-weight:700;margin-bottom:14px}
-.lede{color:var(--muted);font-size:1.1rem;max-width:56ch}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
-.hero img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block}
-section{margin-top:72px}
-.sub{color:var(--muted);margin-bottom:28px;max-width:62ch}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;border-top:2px solid var(--ink)}
-.fact{padding:18px 16px 0 0}
-.fact+.fact{padding-left:16px;border-left:1px solid var(--line)}
-.fact b{font-variant-numeric:tabular-nums;display:block;font-size:2.3rem;line-height:1.1;letter-spacing:-.02em;font-weight:800}
-.fact span{display:block;color:var(--muted);font-size:.9rem;margin-top:4px}
-.stages{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
-.stage{padding:20px 18px 0 0}
-.stage+.stage{padding-left:18px;border-left:1px solid var(--line)}
-.stage i{font-style:normal;color:var(--accent);font-weight:800}
-.stage h3{font-size:1.05rem;margin:6px 0 8px;line-height:1.3}
-.stage p{color:var(--muted);font-size:.95rem}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px}
-.panel h3{margin:0 0 4px;font-size:1.15rem}
-.panel .role{color:var(--muted);font-size:.95rem;margin-bottom:14px}
-.panel p+p{margin-top:10px}
-.panel strong{font-weight:700}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.gallery figure{margin:0}
-.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;display:block;background:var(--line)}
-.gallery figcaption{color:var(--muted);font-size:.88rem;margin-top:6px}
-.chart{margin-top:8px}
-.row{display:grid;grid-template-columns:52px 1fr;align-items:center;gap:14px;margin:10px 0}
-.row .y{color:var(--muted);font-weight:500}
-.track{height:44px}
-.bar{height:100%;width:0;background:var(--bar);border-radius:6px;display:flex;align-items:center;justify-content:flex-end;padding-right:12px;color:#fff;font-weight:700;transition:width 1s cubic-bezier(.2,.7,.2,1)}
-.row:last-child .bar{background:var(--bar-hi)}
-.ready .bar{width:var(--w)}
-.note{color:var(--muted);margin-top:16px}
-.note b{color:var(--ink)}
-footer{margin-top:72px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
-@media (max-width:760px){
-  main{padding:40px 20px 64px}
-  .hero{grid-template-columns:1fr;gap:28px}
-  .hero img{aspect-ratio:4/3}
-  .facts,.stages{grid-template-columns:1fr 1fr}
-  .fact:nth-child(3),.stage:nth-child(3){padding-left:0;border-left:0}
-  .fact:nth-child(n+3){margin-top:18px}
-  .stage:nth-child(n+3){margin-top:12px;border-top:1px solid var(--line)}
-  .two{grid-template-columns:1fr}
-  .gallery{grid-template-columns:1fr 1fr}
-}
-@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+:root{--cream:#fff6e9;--paper:#fffdf8;--ink:#28334f;--muted:#697087;--orange:#f36b4f;--yellow:#ffd166;--green:#a9c9a5;--blue:#91b8d8;--line:#eadfce;--shadow:0 18px 50px rgba(60,45,30,.09;)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(255,246,233,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(234,223,206,.8)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 1.15rem "Space Grotesk";letter-spacing:-.06em}.brand span{color:var(--orange)}.navlinks{display:flex;gap:28px;font-size:.9rem;font-weight:700}.navlinks a{transition:color .2s}.navlinks a:hover{color:var(--orange)}.menu-btn{display:none;border:0;background:var(--yellow);border-radius:50%;width:42px;height:42px;font-size:1.2rem}
+.hero{padding:76px 0 56px;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;min-height:610px}.eyebrow{display:inline-flex;align-items:center;gap:9px;background:var(--paper);border:1px solid var(--line);padding:8px 14px;border-radius:99px;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.dot{width:9px;height:9px;border-radius:50%;background:#71a875;box-shadow:0 0 0 5px rgba(113,168,117,.14)}h1,h2,h3,p{margin-top:0}.hero h1{font:700 clamp(3.8rem,8vw,7.3rem)/.94 "Space Grotesk";letter-spacing:-.085em;margin:24px 0}.hero h1 .orange{color:var(--orange)}.hero h1 .stroke{color:transparent;-webkit-text-stroke:2px var(--ink)}.rotating{display:inline-block;min-width:4ch;color:var(--orange);border-bottom:5px solid var(--yellow)}.intro{max-width:540px;color:var(--muted);font-size:1.12rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 20px;border-radius:99px;font-weight:800;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(60,45,30,.12)}.primary{background:var(--orange);color:white}.secondary{background:var(--paper);border:1px solid var(--line)}.hero-art{position:relative;min-height:450px;display:grid;place-items:center}.photo-frame{position:relative;width:min(100%,440px);transform:rotate(3deg);background:white;padding:12px 12px 48px;border-radius:18px;box-shadow:0 24px 60px rgba(50,40,30,.18)}.photo-frame img{display:block;width:100%;height:390px;object-fit:cover;border-radius:10px}.photo-caption{position:absolute;bottom:12px;left:18px;font:700 1rem "Space Grotesk"}.sticker{position:absolute;display:grid;place-items:center;border-radius:50%;font-weight:800;text-align:center;z-index:2;box-shadow:0 12px 24px rgba(50,40,30,.12)}.sticker.sun{width:104px;height:104px;background:var(--yellow);right:-12px;top:8px;transform:rotate(12deg);font-size:1.1rem}.sticker.note{width:112px;height:112px;background:var(--green);left:-24px;bottom:24px;transform:rotate(-12deg);font-size:.82rem;line-height:1.2}.spark{position:absolute;color:var(--orange);font-size:3rem}.spark.one{top:22%;left:2%}.spark.two{right:1%;bottom:20%;color:#d8a52b}
+.marquee{overflow:hidden;background:var(--ink);color:var(--cream);padding:14px 0;transform:rotate(-1deg) scale(1.02)}.marquee-track{display:flex;gap:34px;white-space:nowrap;width:max-content;animation:marquee 28s linear infinite;font:700 1rem "Space Grotesk";letter-spacing:.08em;text-transform:uppercase}.marquee-track span{color:var(--yellow)}@keyframes marquee{to{transform:translateX(-50%)}}
+section{padding:100px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:38px}.kicker{color:var(--orange);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}.section-head h2{font:700 clamp(2.5rem,5vw,4.3rem)/1 "Space Grotesk";letter-spacing:-.07em;margin:8px 0 0}.section-head p{max-width:410px;color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px}.about-card{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:34px}.about-card.color{background:var(--yellow);border:0;transform:rotate(-1deg)}.about-card h3{font:700 1.8rem "Space Grotesk";letter-spacing:-.05em}.about-card p{color:var(--muted)}.about-card.color p{color:#5b4b2e}.pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.pill{padding:8px 12px;border:1px solid var(--line);border-radius:99px;background:var(--paper);font-size:.82rem;font-weight:700}.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}.metric{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px}.metric strong{display:block;font:700 clamp(2rem,4vw,3.3rem)/1 "Space Grotesk";letter-spacing:-.07em;color:var(--orange)}.metric span{display:block;color:var(--muted);font-size:.84rem;margin-top:10px}
+.expertise{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{padding:26px;background:var(--paper);border:1px solid var(--line);border-radius:22px;min-height:220px;transition:transform .25s}.skill:hover{transform:translateY(-7px) rotate(-1deg)}.skill .emoji{font-size:2rem}.skill h3{font:700 1.25rem "Space Grotesk";margin:18px 0 8px}.skill p{color:var(--muted);font-size:.92rem;margin:0}
+.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.work-card{background:var(--paper);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .25s,box-shadow .25s}.work-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(60,45,30,.1)}.work-card img{width:100%;height:250px;object-fit:cover;display:block}.work-copy{padding:24px}.work-copy .tag{font-size:.75rem;color:var(--orange);font-weight:800;text-transform:uppercase;letter-spacing:.1em}.work-copy h3{font:700 1.55rem "Space Grotesk";letter-spacing:-.04em;margin:8px 0}.work-copy p{color:var(--muted);margin-bottom:16px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chips span{background:#f5eddf;border-radius:99px;padding:6px 10px;font-size:.75rem;font-weight:700}
+.process{background:var(--ink);color:var(--cream);border-radius:30px;padding:42px}.process .section-head p{color:#c1c6d2}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.step{border-top:1px solid rgba(255,255,255,.25);padding-top:18px}.step b{color:var(--yellow);font:700 2rem "Space Grotesk"}.step h3{font:700 1.15rem "Space Grotesk";margin:10px 0}.step p{color:#c1c6d2;font-size:.9rem;margin:0}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:190px 190px;gap:12px}.gallery figure{margin:0;overflow:hidden;border-radius:18px;position:relative;background:#ddd}.gallery figure:first-child{grid-row:span 2}.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.gallery figure:hover img{transform:scale(1.06)}.gallery figcaption{position:absolute;bottom:10px;left:10px;background:rgba(255,253,248,.92);padding:7px 11px;border-radius:99px;font-size:.75rem;font-weight:800}
+.growth{background:#e8f0e4;border-radius:28px;padding:38px;display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:center}.growth h3{font:700 2rem/1.1 "Space Grotesk";letter-spacing:-.05em}.growth p{color:#596b59}.bars{display:grid;gap:12px}.barrow{display:grid;grid-template-columns:52px 1fr 65px;gap:12px;align-items:center;font-weight:700;font-size:.85rem}.bartrack{height:20px;background:rgba(40,51,79,.1);border-radius:99px;overflow:hidden}.barfill{height:100%;width:0;background:var(--orange);border-radius:99px;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}.is-visible .barfill{width:var(--w)}.contact{background:var(--orange);color:white;border-radius:32px;padding:56px;position:relative;overflow:hidden}.contact h2{font:700 clamp(2.8rem,6vw,5rem)/.98 "Space Grotesk";letter-spacing:-.08em;max-width:760px;margin:12px 0 20px}.contact p{max-width:520px;color:#fff0e9}.contact .btn{background:var(--yellow);color:var(--ink);margin-top:12px}.contact .big-star{position:absolute;right:6%;top:8%;font-size:9rem;color:rgba(255,255,255,.22)}footer{padding:30px 0 42px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:.85rem}.social{display:flex;gap:18px;font-weight:700}.social a:hover{color:var(--orange)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:55px}.hero-art{min-height:400px}.expertise{grid-template-columns:1fr 1fr}.numbers{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.growth{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:600px){.wrap{width:min(100% - 32px,1160px)}.nav{height:66px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:var(--cream);padding:18px 24px 24px;flex-direction:column;gap:16px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.hero{padding:48px 0 34px;gap:20px}.hero h1{font-size:clamp(3.5rem,17vw,5.2rem)}.hero-art{min-height:340px}.photo-frame{width:82%}.photo-frame img{height:280px}.sticker.sun{width:82px;height:82px;font-size:.9rem;right:0}.sticker.note{width:88px;height:88px;font-size:.72rem;left:0}section{padding:72px 0}.section-head h2{font-size:2.7rem}.about-grid,.work-grid{grid-template-columns:1fr}.about-card{padding:26px}.numbers{gap:9px}.metric{padding:16px}.metric strong{font-size:2rem}.metric span{font-size:.76rem}.expertise{gap:9px}.skill{padding:18px;min-height:205px}.skill h3{font-size:1.05rem}.steps{gap:18px}.process{padding:26px 22px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:180px 140px 140px}.gallery figure:first-child{grid-row:span 2}.gallery figure:last-child{display:none}.growth{padding:26px 20px}.barrow{grid-template-columns:42px 1fr 54px;gap:8px;font-size:.75rem}.contact{padding:36px 25px}.contact .big-star{font-size:5rem;right:4%;top:3%}footer{flex-direction:column}.marquee-track{font-size:.85rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee-track{animation:none}.reveal{opacity:1;transform:none;transition:none}.barfill{transition:none}}
 </style>
 </head>
 <body>
-<main>
-  <header>
-    <div class="hero">
-      <div>
-        <p class="name">Emma Jiseong Ryu</p>
-        <h1>Large-scale travel project management</h1>
-        <p class="lede">Solo project lead for school group travel in Korea. I run each project from public bid and cost estimate through on-site operations and final settlement, for groups of 100–200+ people.</p>
-      </div>
-      <img src="assets/img/buses-dusk.webp" alt="Two charter buses parked at sunrise before a group departure">
-    </div>
-    <div class="facts">
-      <div class="fact"><b data-to="45" data-suffix="+">45+</b><span>Projects completed, 2023–2026</span></div>
-      <div class="fact"><b data-to="2.26" data-dec="2" data-prefix="₩" data-suffix="B+">₩2.26B+</b><span>Contract budget managed (about $1.6M), zero incidents</span></div>
-      <div class="fact"><b data-to="5060" data-suffix="+">5,060+</b><span>Students and teachers guided, domestic and overseas</span></div>
-      <div class="fact"><b data-to="132" data-prefix="+" data-suffix="%">+132%</b><span>Annual project volume growth, 2023 to 2026</span></div>
-    </div>
-  </header>
-
-  <section>
-    <h2>One owner for all four stages</h2>
-    <p class="sub">I handle every step myself, from winning public bids to submitting the final expense report.</p>
-    <div class="stages">
-      <div class="stage"><i>1</i><h3>Bid and cost estimate</h3><p>Analyze public procurement requirements, plan custom routes, and set unit costs with win rate and margin in mind.</p></div>
-      <div class="stage"><i>2</i><h3>Vendor sourcing and contracts</h3><p>Negotiate rates and schedules, then sign with hotels, group dining, charter buses, air and sea carriers, and certified safety staff.</p></div>
-      <div class="stage"><i>3</i><h3>On-site leadership</h3><p>Lead groups of up to 390+, handle weather disruptions, adjust schedules in real time, and control safety risks.</p></div>
-      <div class="stage"><i>4</i><h3>Final settlement</h3><p>Deliver settlements that meet education office and public audit standards, with tax invoices and receipts and zero discrepancies.</p></div>
-    </div>
-  </section>
-
-  <section>
-    <h2>The link between schools and vendors</h2>
-    <p class="sub">I'm the single point of contact, keeping every party on one clear schedule.</p>
-    <div class="two">
-      <div class="panel">
-        <h3>Client side</h3>
-        <p class="role">School administration and accompanying teachers</p>
-        <p><strong>School administration:</strong> contracts, bid documents, payment schedules, post-trip settlement records, and audit standards.</p>
-        <p><strong>Teachers and chaperones:</strong> educational goals, student safety rules, room assignments, and real-time emergency contacts.</p>
-      </div>
-      <div class="panel">
-        <h3>Vendor side</h3>
-        <p class="role">Lodging, dining, transport, and safety staff</p>
-        <p>I consolidate dozens of external suppliers into a single master timeline, coordinating hotel check-ins, group meals, bus dispatch, and safety staff shifts so everything runs on time.</p>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <h2>From the field</h2>
-    <p class="sub">Photos from school trips I ran.</p>
-    <div class="gallery">
-      <figure><img loading="lazy" src="assets/img/hall.webp" alt="Group briefing in a banquet hall"><figcaption>Group briefing in a banquet hall</figcaption></figure>
-      <figure><img loading="lazy" src="assets/img/buses-line.webp" alt="A line of chartered buses under a clear sky"><figcaption>Chartered bus fleet, ready to dispatch</figcaption></figure>
-      <figure><img loading="lazy" src="assets/img/port.webp" alt="Group luggage lined up at a ferry terminal"><figcaption>Group luggage at the port</figcaption></figure>
-      <figure><img loading="lazy" src="assets/img/memorial.webp" alt="Group at the Jeju 4·3 Peace Memorial Hall" style="object-position:center 35%"><figcaption>Jeju 4·3 Peace Memorial Hall</figcaption></figure>
-      <figure><img loading="lazy" src="assets/img/seongsan.webp" alt="Group in front of Seongsan Ilchulbong" style="object-position:center 30%"><figcaption>Seongsan Ilchulbong, Jeju</figcaption></figure>
-      <figure><img loading="lazy" src="assets/img/jet.webp" alt="Students in life vests before a jet boat ride"><figcaption>Jet boat safety briefing</figcaption></figure>
-      <figure><img loading="lazy" src="assets/img/onsen.webp" alt="Blue hot spring pool and a red railing" style="object-position:center 75%"><figcaption>Hot spring stop, overseas trip</figcaption></figure>
-      <figure><img loading="lazy" src="assets/img/beach.webp" alt="Beach with blue sky" style="object-position:center 60%"><figcaption>Beach stop</figcaption></figure>
-      <figure><img loading="lazy" src="assets/img/arena.webp" alt="Baseball-themed venue with a standings board"><figcaption>Baseball-themed venue visit</figcaption></figure>
-    </div>
-  </section>
-
-  <section>
-    <h2>Steady growth into large-scale and overseas trips</h2>
-    <p class="sub">Reliable delivery led to repeat school contracts, larger groups, and international programs.</p>
-    <div class="chart" id="chart" role="img" aria-label="Project volume in millions of won: 2023, 323; 2024, 447; 2025, 740; 2026, 751">
-      <div class="row"><span class="y">2023</span><div class="track"><div class="bar" style="--w:43%">323</div></div></div>
-      <div class="row"><span class="y">2024</span><div class="track"><div class="bar" style="--w:59.5%">447</div></div></div>
-      <div class="row"><span class="y">2025</span><div class="track"><div class="bar" style="--w:98.5%">740</div></div></div>
-      <div class="row"><span class="y">2026</span><div class="track"><div class="bar" style="--w:100%">751</div></div></div>
-    </div>
-    <p class="note">Project volume in ₩ million. Grew <b>2.3× (+132%)</b> from ₩323M in 2023 to ₩751M in 2026.</p>
-  </section>
-
-  <footer>Emma Jiseong Ryu · Large-scale travel project management · 2023–2026</footer>
+<div class="topbar"><div class="wrap nav"><a class="brand" href="#home">EMMA<span>.</span>RYU</a><button class="menu-btn" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="navlinks" aria-label="Main navigation"><a href="#about">ABOUT</a><a href="#what-i-do">WHAT I DO</a><a href="#work">SELECTED WORK</a><a href="#contact">SAY HELLO</a></nav></div></div>
+<main id="home">
+<header class="wrap hero">
+<div><div class="eyebrow"><span class="dot"></span> OPEN TO NEW POSSIBILITIES</div><h1>HELLO,<br>I'M <span class="orange">EMMA</span><span class="stroke">!</span><br>I MAKE<br><span class="rotating" id="rotating-word">IDEAS</span><br>HAPPEN.</h1><p class="intro">Travel-minded. People-focused. Always curious. I bring ideas to life through thoughtful travel experiences, hands-on project leadership and creative marketing.</p><div class="actions"><a class="btn primary" href="#work">Explore my work <span>↗</span></a><a class="btn secondary" href="#about">A little about me ↓</a></div></div>
+<div class="hero-art"><span class="spark one">✳</span><span class="spark two">✦</span><div class="sticker sun">GOOD<br>VIBES<br>ONLY ☀</div><div class="photo-frame"><img src="assets/img/buses-dusk.webp" alt="Charter buses ready for a group journey"><div class="photo-caption">Big plans. Real experiences.</div></div><div class="sticker note">LET'S<br>GO<br>PLACES! ↗</div></div>
+</header>
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>✳</span> TRAVEL WITH PURPOSE <span>✳</span> MAKE IDEAS HAPPEN <span>✳</span> PEOPLE FIRST <span>✳</span> STAY CURIOUS <span>✳</span> TRAVEL WITH PURPOSE <span>✳</span> MAKE IDEAS HAPPEN <span>✳</span> PEOPLE FIRST <span>✳</span> STAY CURIOUS</div></div>
+<section class="wrap reveal" id="about"><div class="section-head"><div><div class="kicker">01 / THE PERSON BEHIND THE PLANS</div><h2>A curious mind<br>with a get-it-done heart.</h2></div><p>I'm a travel and project professional with a marketing mindset. I love connecting people, places and ideas — then making all the moving parts work.</p></div><div class="about-grid"><article class="about-card color"><h3>My kind of work?</h3><p>Work that mixes creativity with coordination. One day I'm shaping a travel plan; the next, I'm solving an on-the-ground challenge, aligning partners or thinking about how a story should reach its audience.</p><p>I studied marketing, spent years in Canada, and now bring that cross-cultural perspective into travel operations and creative projects.</p></article><article class="about-card"><h3>A little bit of everything.</h3><p>From marketing and content to large-scale group travel, I enjoy seeing the big picture without losing sight of the little details. I'm at my best when people, planning and a clear purpose come together.</p><div class="pill-row"><span class="pill">Curious by nature</span><span class="pill">People person</span><span class="pill">Calm in motion</span><span class="pill">Creative thinker</span><span class="pill">Hands-on doer</span></div></article></div>
+<div class="numbers"><div class="metric"><strong data-count="45" data-suffix="+">45+</strong><span>Travel projects delivered<br>2023–2026</span></div><div class="metric"><strong data-count="2.26" data-prefix="₩" data-suffix="B+" data-decimals="2">₩2.26B+</strong><span>Contract budget managed</span></div><div class="metric"><strong data-count="5060" data-suffix="+">5,060+</strong><span>Students & teachers guided</span></div><div class="metric"><strong data-count="132" data-prefix="+" data-suffix="%">+132%</strong><span>Project volume growth<br>2023–2026</span></div></div></section>
+<section class="wrap reveal" id="what-i-do"><div class="section-head"><div><div class="kicker">02 / MY TOOLKIT</div><h2>Different hats.<br>One curious brain.</h2></div><p>I move between strategy and execution — bringing structure to complex projects and creativity to the way experiences are shared.</p></div><div class="expertise"><article class="skill"><div class="emoji">🧭</div><h3>Travel Planning</h3><p>Building thoughtful itineraries, coordinating suppliers and creating smooth group experiences.</p></article><article class="skill"><div class="emoji">🗂️</div><h3>Project Management</h3><p>Taking ownership from proposals and budgets to logistics, on-site delivery and settlement.</p></article><article class="skill"><div class="emoji">💡</div><h3>Marketing & Branding</h3><p>Bringing a marketing perspective to audience needs, brand stories, campaigns and business growth.</p></article><article class="skill"><div class="emoji">📸</div><h3>Content & Storytelling</h3><p>Turning places, people and everyday discoveries into engaging content and memorable stories.</p></article></div></section>
+<section class="wrap reveal" id="work"><div class="section-head"><div><div class="kicker">03 / A FEW THINGS I'VE MADE HAPPEN</div><h2>Selected work,<br>real-world impact.</h2></div><p>A snapshot of the work I enjoy most: bringing people together, making complex plans feel simple and giving ideas room to grow.</p></div><div class="work-grid"><article class="work-card"><img src="assets/img/buses-line.webp" alt="Charter buses lined up for a group departure" loading="lazy"><div class="work-copy"><div class="tag">TRAVEL OPERATIONS · 2023–2026</div><h3>Large-scale school travel</h3><p>Led end-to-end school group travel projects — from public bids, costing and supplier contracts to on-site leadership and final settlement.</p><div class="chips"><span>45+ projects</span><span>Up to 390+ people</span><span>End-to-end ownership</span></div></div></article><article class="work-card"><img src="assets/img/port.webp" alt="Group luggage prepared at a ferry terminal" loading="lazy"><div class="work-copy"><div class="tag">CULTURAL EXCHANGE · INTERNATIONAL</div><h3>Youth travel & cultural discovery</h3><p>Planning youth-focused overseas experiences that connect participants with new places, local culture and each other.</p><div class="chips"><span>Program planning</span><span>Team missions</span><span>On-site coordination</span></div></div></article><article class="work-card"><img src="assets/img/seongsan.webp" alt="Travel group visiting Seongsan Ilchulbong in Jeju" loading="lazy"><div class="work-copy"><div class="tag">DESTINATION STORYTELLING</div><h3>Making places memorable</h3><p>Exploring how local destinations, experiences and stories can be shaped into content that makes people want to discover more.</p><div class="chips"><span>Local tourism</span><span>Content ideas</span><span>Audience perspective</span></div></div></article><article class="work-card"><img src="assets/img/hall.webp" alt="A large group gathered in an event hall" loading="lazy"><div class="work-copy"><div class="tag">MARKETING BACKGROUND</div><h3>Creative thinking, practical execution</h3><p>Built a foundation in marketing in Canada, including digital content, SEO, social media, campaign planning and brand experience.</p><div class="chips"><span>Digital marketing</span><span>Brand storytelling</span><span>Content planning</span></div></div></article></div></section>
+<section class="wrap reveal"><div class="process"><div class="section-head"><div><div class="kicker" style="color:var(--yellow)">04 / HOW I WORK</div><h2>From “what if?”<br>to “it's done.”</h2></div><p>Good ideas need both imagination and follow-through. Here's how I turn a plan into a real experience.</p></div><div class="steps"><div class="step"><b>01</b><h3>Discover</h3><p>Listen, ask questions and understand the people, purpose and possibilities.</p></div><div class="step"><b>02</b><h3>Design</h3><p>Shape the idea into a clear plan, budget, timeline and experience.</p></div><div class="step"><b>03</b><h3>Deliver</h3><p>Bring people and partners together, solve problems and keep things moving.</p></div><div class="step"><b>04</b><h3>Reflect</h3><p>Review the outcome, learn from the details and make the next one better.</p></div></div></div></section>
+<section class="wrap reveal"><div class="section-head"><div><div class="kicker">05 / OUT IN THE WORLD</div><h2>Somewhere between<br>the plan and the magic.</h2></div><p>The best part of travel is what happens when people, places and unexpected moments meet.</p></div><div class="gallery"><figure><img src="assets/img/memorial.webp" alt="Visit to Jeju 4·3 Peace Memorial Hall" loading="lazy"><figcaption>Learning through travel</figcaption></figure><figure><img src="assets/img/jet.webp" alt="Students preparing for a jet boat activity" loading="lazy"><figcaption>Safety comes first</figcaption></figure><figure><img src="assets/img/onsen.webp" alt="Outdoor hot spring pool" loading="lazy"><figcaption>A new perspective</figcaption></figure><figure><img src="assets/img/beach.webp" alt="Sunny beach destination" loading="lazy"><figcaption>Take the scenic route</figcaption></figure><figure><img src="assets/img/arena.webp" alt="Baseball-themed venue" loading="lazy"><figcaption>Make it an experience</figcaption></figure></div></section>
+<section class="wrap reveal"><div class="growth"><div><div class="kicker">A TRACK RECORD OF GROWTH</div><h3>Growing projects.<br>Growing possibilities.</h3><p>Annual project volume grew from ₩323M in 2023 to ₩751M in 2026 — a 132% increase.</p></div><div class="bars" id="growth-bars"><div class="barrow"><span>2023</span><div class="bartrack"><div class="barfill" style="--w:43%"></div></div><span>₩323M</span></div><div class="barrow"><span>2024</span><div class="bartrack"><div class="barfill" style="--w:59.5%"></div></div><span>₩447M</span></div><div class="barrow"><span>2025</span><div class="bartrack"><div class="barfill" style="--w:98.5%"></div></div><span>₩740M</span></div><div class="barrow"><span>2026</span><div class="bartrack"><div class="barfill" style="--w:100%"></div></div><span>₩751M</span></div></div></div></section>
+<section class="wrap reveal" id="contact"><div class="contact"><div class="kicker" style="color:var(--yellow)">NEXT CHAPTER, ANYONE?</div><h2>Let's make something meaningful happen.</h2><p>Have a project, an idea, or an opportunity where travel, people and creativity come together? I'd love to hear about it.</p><a class="btn" href="https://github.com/emmaNryu" target="_blank" rel="noopener">Find me on GitHub ↗</a><span class="big-star">✳</span></div></section>
 </main>
+<footer class="wrap"><span>© <span id="year"></span> Emma Ryu. Made with curiosity & a little sunshine.</span><div class="social"><a href="https://github.com/emmaNryu" target="_blank" rel="noopener">GitHub ↗</a><a href="https://blog.naver.com/turnintoblue" target="_blank" rel="noopener">Travel Blog ↗</a><a href="#home">Back to top ↑</a></div></footer>
 <script>
-requestAnimationFrame(function(){setTimeout(function(){document.getElementById('chart').classList.add('ready')},150)});
 (function(){
-  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var els=document.querySelectorAll('.fact b[data-to]');
-  els.forEach(function(el){
-    var to=parseFloat(el.dataset.to),dec=parseInt(el.dataset.dec||'0',10),pre=el.dataset.prefix||'',suf=el.dataset.suffix||'';
-    function fmt(v){return pre+v.toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf}
-    el.textContent=fmt(0);
-    var start=null,dur=1500;
-    function step(t){
-      if(start===null)start=t;
-      var k=Math.min((t-start)/dur,1),e=1-Math.pow(1-k,3);
-      el.textContent=fmt(to*e);
-      if(k<1)requestAnimationFrame(step);else el.textContent=fmt(to);
-    }
-    setTimeout(function(){requestAnimationFrame(step)},200);
-  });
+ const words=["IDEAS","TRIPS","MOMENTS","IMPACT"],word=document.getElementById("rotating-word");let i=0;
+ if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){setInterval(()=>{i=(i+1)%words.length;word.animate([{opacity:1,transform:"translateY(0)"},{opacity:0,transform:"translateY(-12px)"}],{duration:180}).onfinish=()=>{word.textContent=words[i];word.animate([{opacity:0,transform:"translateY(12px)"},{opacity:1,transform:"translateY(0)"}],{duration:220})}},1900)}
+ document.querySelector(".menu-btn").addEventListener("click",function(){const nav=document.querySelector(".navlinks"),open=nav.classList.toggle("open");this.setAttribute("aria-expanded",String(open));this.textContent=open?"×":"☰"});
+ document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>{document.querySelector(".navlinks").classList.remove("open");document.querySelector(".menu-btn").setAttribute("aria-expanded","false");document.querySelector(".menu-btn").textContent="☰"}));
+ document.getElementById("year").textContent=new Date().getFullYear();
+ const reveal=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");reveal.unobserve(e.target)}}),{threshold:.12});
+ document.querySelectorAll(".reveal").forEach(el=>reveal.observe(el));
+ const bars=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("is-visible");bars.unobserve(e.target)}}),{threshold:.25});bars.observe(document.getElementById("growth-bars"));
+ const counters=new IntersectionObserver(entries=>entries.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=Number(el.dataset.count),dec=Number(el.dataset.decimals||0),pre=el.dataset.prefix||"",suf=el.dataset.suffix||"",start=performance.now(),duration=1300;function tick(now){const p=Math.min((now-start)/duration,1),v=to*(1-Math.pow(1-p,3));el.textContent=pre+v.toLocaleString("en-US",{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf;if(p<1)requestAnimationFrame(tick)}requestAnimationFrame(tick);counters.unobserve(el)}),{threshold:.5});
+ document.querySelectorAll("[data-count]").forEach(el=>counters.observe(el));
 })();
 </script>
-</body>
-</html>
+</body></html>
